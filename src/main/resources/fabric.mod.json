@@ -7,7 +7,7 @@
 	"description": "A semiconductor that emits light when current flows through it.",
 
 	"icon": "assets/led/icon.png",
-	"license": "MIT",
+	"license": "LGPL 3.0",
 	"contact": {
 		"homepage": "http://darktree.net/",
 		"sources": "https://github.com/magistermaks/mod-led",
