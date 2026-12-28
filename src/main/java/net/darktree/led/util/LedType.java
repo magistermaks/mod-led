@@ -3,6 +3,7 @@ package net.darktree.led.util;
 import net.minecraft.util.ARGB;
 import net.minecraft.world.item.DyeColor;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.item.component.FireworkExplosion;
 import net.minecraft.world.level.block.Block;
 
 public class LedType {
@@ -30,7 +31,7 @@ public class LedType {
 	}
 
 	public int getTint() {
-		return ARGB.opaque(color.getFireworkColor());
+		return ARGB.opaque(FireworkExplosion.defaultFireworkTint(color));
 	}
 
 }
