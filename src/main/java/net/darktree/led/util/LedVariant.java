@@ -10,7 +10,7 @@ import net.minecraft.world.item.crafting.CraftingBookCategory;
 import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.item.crafting.Recipe;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 
 import java.util.HashMap;
@@ -63,7 +63,7 @@ public enum LedVariant {
     }
 
     public BlockBehaviour.Properties applySettings(BlockBehaviour.Properties settings) {
-        return settings.sound(SoundType.METAL).strength(reinforced ? 0.8f : 0.3f);
+        return settings.sound(BlockSoundSets.METAL).strength(reinforced ? 0.8f : 0.3f);
     }
 
     public int getLightLevel() {
